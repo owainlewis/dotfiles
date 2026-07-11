@@ -18,5 +18,6 @@
 
 - Discussion and planning are read-only unless I ask for changes.
 - Before coding, define one task with acceptance criteria and checks. A conversation task is enough; create a GitHub issue only when asked.
+- Use short task branch names without agent names or prefixes.
 - Follow `task-to-pr` for every repository change: branch and worktree from `origin/main`, implement, verify, review, commit, push, and open a GitHub PR without asking again.
 - Never merge unless I ask.
